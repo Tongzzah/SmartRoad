@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Builds & Outputs
+dist/
+build/
+.gradle/
+.idea/
+app/build/
+*.apk
+*.aar
+
+# Sensitive / Local config
+.env
+.env.local
+local.properties
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# System / OS
+.DS_Store
+Thumbs.db
+
+# Exclude guidelines and tasklists per user request
+guidelines.md
+tasklist-mobile.md
+tasklist-backend.md

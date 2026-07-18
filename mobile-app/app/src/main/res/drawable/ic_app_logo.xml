@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Blue Shield -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M12,2L4,5v6.09c0,5.05 3.41,9.76 8,10.91c4.59,-1.15 8,-5.86 8,-10.91V5L12,2z"/>
+    <!-- White Road -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11,7h2l1,10h-4z M10.5,12h3v1h-3z M11.2,9h1.6v1h-1.6z"/>
+</vector>

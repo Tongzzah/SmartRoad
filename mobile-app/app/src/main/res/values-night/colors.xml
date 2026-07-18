@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark slate theme for night mode -->
+    <color name="primary">#3b82f6</color>
+    <color name="primary_dark">#2563eb</color>
+    <color name="on_primary">#ffffff</color>
+
+    <color name="background">#0f172a</color>
+    <color name="on_background">#f8fafc</color>
+
+    <color name="surface">#1e293b</color>
+    <color name="on_surface">#f8fafc</color>
+
+    <color name="secondary">#60a5fa</color>
+    <color name="on_secondary">#0f172a</color>
+
+    <color name="gray_light">#334155</color>
+    <color name="gray_text">#94a3b8</color>
+</resources>
